@@ -1,0 +1,6 @@
+print("Welcome to Python 100 days Bootcamp")
+name=str(input("Enter Your Name:"))
+date=str(input("Enter Today Date:"))
+description=input("Describe What You Have Learnt")
+max_char=len(description)
+print("Myself "+name+ "\nToday Is "+date+ "\nI have Learned Is "+description+ "\nThe Length Of Description Is "+str(max_char))
